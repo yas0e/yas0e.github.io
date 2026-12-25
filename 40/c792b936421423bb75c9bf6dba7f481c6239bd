@@ -1,0 +1,19 @@
+404.html
+  s_74de36d3f12af5::t_80b063daa26673 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "40c792b936421423bb75c9bf6dba7f481c6239bd",
+  "prompts": {},
+  "sessions": {
+    "s_74de36d3f12af5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "621e38cf-ca77-474a-974e-382f359a7e49",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "s0nia <yas0e@users.noreply.github.com>"
+    }
+  }
+}
